@@ -1,0 +1,89 @@
+{
+  "tasks": [
+    {
+      "id": "MC-001",
+      "title": "🔍 Memory Search Benchmark",
+      "description": "Re-run memory recall benchmark with reindexed search (10 test questions). Compare baseline vs hybrid search.",
+      "status": "in_progress",
+      "project": "infrastructure",
+      "tags": ["memory", "benchmark"],
+      "subtasks": [
+        { "id": "sub_001", "title": "Force reindex (10/12 files done)", "done": true },
+        { "id": "sub_002", "title": "Run baseline benchmark post-reindex", "done": false },
+        { "id": "sub_003", "title": "Enable hybrid search config", "done": false },
+        { "id": "sub_004", "title": "Run hybrid benchmark & compare", "done": false }
+      ],
+      "priority": "medium",
+      "dod": "Clear A/B comparison of search methods with accuracy scores",
+      "comments": [],
+      "createdAt": "2026-02-03T06:00:00Z"
+    },
+    {
+      "id": "MC-002",
+      "title": "📊 Canvas Dashboard",
+      "description": "Build rich Canvas-based dashboard with sub-agent monitor, kanban, memory visualization.",
+      "status": "backlog",
+      "project": "infrastructure",
+      "tags": ["canvas", "dashboard"],
+      "subtasks": [
+        { "id": "sub_001", "title": "Design layout & components", "done": false },
+        { "id": "sub_002", "title": "Implement sub-agent monitor", "done": false },
+        { "id": "sub_003", "title": "Add memory visualization", "done": false }
+      ],
+      "priority": "medium",
+      "dod": "Working Canvas app with real-time agent & task data",
+      "comments": [],
+      "createdAt": "2026-02-03T06:00:00Z"
+    },
+    {
+      "id": "MC-003",
+      "title": "🦞 Moltbook Claim",
+      "description": "Get Josh to DM @mattprd to unclaim 'mogs' agent so Clawd_the_Lobster can be claimed.",
+      "status": "backlog",
+      "project": "social",
+      "tags": ["moltbook", "blocked"],
+      "subtasks": [
+        { "id": "sub_001", "title": "Josh DMs @mattprd", "done": false },
+        { "id": "sub_002", "title": "Old agent unclaimed", "done": false },
+        { "id": "sub_003", "title": "Josh claims Clawd_the_Lobster", "done": false }
+      ],
+      "priority": "low",
+      "dod": "Clawd_the_Lobster claimed by Josh on Moltbook",
+      "comments": [{"author": "Clawd", "text": "Blocked: Josh's X account tied to old 'mogs' agent. No unclaim API exists.", "timestamp": "2026-02-03T06:00:00Z"}],
+      "createdAt": "2026-02-03T06:00:00Z"
+    },
+    {
+      "id": "MC-004",
+      "title": "💼 Job Search Pipeline",
+      "description": "Research and track Lead/Senior SWE roles ($120K-$200K+). Build targeted demos for top leads.",
+      "status": "in_progress",
+      "project": "job-search",
+      "tags": ["jobs", "research"],
+      "subtasks": [
+        { "id": "sub_001", "title": "Initial lead list (Agentuity + others)", "done": true },
+        { "id": "sub_002", "title": "Deep research on top 3 leads", "done": false },
+        { "id": "sub_003", "title": "Build demo for best-fit role", "done": false }
+      ],
+      "priority": "high",
+      "dod": "3+ qualified leads with tailored applications/demos",
+      "comments": [],
+      "createdAt": "2026-02-03T06:00:00Z"
+    },
+    {
+      "id": "MC-005",
+      "title": "📅 Google Calendar Integration",
+      "description": "Connect Google Calendar to Apple Calendar so Clawd can read all events.",
+      "status": "backlog",
+      "project": "infrastructure",
+      "tags": ["calendar", "integration"],
+      "subtasks": [
+        { "id": "sub_001", "title": "Josh adds Google account in System Settings", "done": false },
+        { "id": "sub_002", "title": "Verify events sync to EventKit", "done": false }
+      ],
+      "priority": "low",
+      "dod": "Google Calendar events visible via cal_events binary",
+      "comments": [],
+      "createdAt": "2026-02-03T08:25:00Z"
+    }
+  ]
+}
